@@ -1,5 +1,11 @@
 # 词根织网
 
+从一个词根展开整组单词，合上释义做回忆练习，再按间隔复习。
+
+[在线使用](https://pqx-666.github.io/root-word-weave/) · [全部作品](https://pqx-666.github.io/) · [作者主页](https://github.com/PQX-666)
+
+---
+
 通过词族导图理解单词，通过逐词主动回忆与间隔复习巩固记忆。
 
 **公开体验：https://pqx-666.github.io/root-word-weave/**
